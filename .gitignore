@@ -1,0 +1,21 @@
+# 本地旧脚本
+/1.py
+
+# Python 环境和缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# PyInstaller 构建产物
+/build/
+/dist/
+/.gui-build/
+*.spec
+*.exe
+
+# 登录信息、任务和运行日志
+stacker_state.json
+.stacker_state.*.tmp
+*.log
+comment_record.txt
